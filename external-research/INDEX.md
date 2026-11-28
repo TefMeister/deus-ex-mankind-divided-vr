@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; watch check: one search found no public Mankind Divided VR mod (the one Tefa saw on Discord is still not public). Nothing new.
+**Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: still no public VR mod found (only the official 2017 VR Experience). Nothing new.
+
+_Previous: **Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; watch check: one search found no public Mankind Divided VR mod (the one Tefa saw on Discord is still not public). Nothing new._
 
 _Previous: **Last `/gr` pass: 2026-11-07 (estate sweep) — CHECK-IN.** Inbox empty; watch check for the VR mod Tefa saw on Discord (web and GitHub search): still nothing public, only Eidos's 2017 VR Experience. Nothing new._
 
