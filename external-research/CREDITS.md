@@ -24,3 +24,7 @@ are not, or you are a rights holder who wants something corrected or removed, op
 - **Paul James, Road to VR**, review of the free VR Experience — https://roadtovr.com/deus-ex-mankind-divideds-free-vr-experience-is-a-beautiful-glimpse-at-the-future/
 - **Deus Ex fan wiki** (Fandom) contributors — https://deusex.fandom.com/wiki/Deus_Ex:_Mankind_Divided_-_VR_Experience
 - **360900**, tinkergame wiki "Side by Side VR" — https://github.com/360900/tinkergame/wiki/Side-by-Side-VR
+
+## Sources (2026-12-23)
+
+- **BerZerker96**, DeusEx-MankindDivided-VR (README, releases): https://github.com/BerZerker96/DeusEx-MankindDivided-VR

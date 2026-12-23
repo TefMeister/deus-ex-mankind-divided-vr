@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: still no public VR mod found (only the official 2017 VR Experience). Nothing new.
+**Last `/gr` pass: 2026-12-23 — CHECK-IN.** Inbox empty. **The maker of the other VR mod now has a name:** BerZerker96, DXMDVR v1.2 (2026-12-20): the game's own stereo drawing, head tracking, HUD panel, first-person cutscenes, gamepad only. It credits our research notes. Watch-list drop left; stays paused.
+
+_Previous: **Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: still no public VR mod found (only the official 2017 VR Experience). Nothing new._
 
 _Previous: **Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; watch check: one search found no public Mankind Divided VR mod (the one Tefa saw on Discord is still not public). Nothing new._
 
