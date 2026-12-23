@@ -1,5 +1,11 @@
 # deus-ex-mankind-divided-vr
 
+> ### ⏸️ Paused (2026-10-27)
+>
+> **A VR mod for Deus Ex: Mankind Divided is being made by someone else.**
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 **Deus Ex: Mankind Divided** (2016), a flat-to-VR modding project. Started 2026-09-15.
 
 | Folder | What lives here |
